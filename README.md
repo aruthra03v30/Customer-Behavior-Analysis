@@ -42,3 +42,10 @@ The repeat-customer rate is the percentage of customers with more than one disti
 
 ## Author
 **Aruthra V S** · [GitHub](https://github.com/aruthra03v30)
+
+
+## 📊 Sample Dashboard
+
+![Customer behavior dashboard](customer_behavior_dashboard.svg)
+
+*This visual is generated from the nine-row synthetic sample CSV included in this repository. It demonstrates the chart layout and analysis workflow; it is not a result from the original project dataset.*
