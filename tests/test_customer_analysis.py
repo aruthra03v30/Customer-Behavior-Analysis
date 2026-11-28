@@ -1,0 +1,17 @@
+import unittest, tempfile
+from pathlib import Path
+from customer_analysis import analyze
+
+class CustomerAnalysisTests(unittest.TestCase):
+ def test_kpis_and_repeat_customer_rate(self):
+  data="customer_id,order_id,order_date,category,amount\\nA,1,2026-01-01,Books,10\\nA,2,2026-01-02,Books,20\\nB,3,2026-01-03,Games,30\\n"
+  with tempfile.TemporaryDirectory() as d:
+   p=Path(d)/"data.csv"; p.write_text(data)
+   result=analyze(p)
+  self.assertEqual(result["total_transactions"],3)
+  self.assertEqual(result["unique_customers"],2)
+  self.assertEqual(result["total_revenue"],60.0)
+  self.assertEqual(result["repeat_customers"],1)
+  self.assertEqual(result["repeat_customer_rate_percent"],50.0)
+
+if __name__=="__main__": unittest.main()
