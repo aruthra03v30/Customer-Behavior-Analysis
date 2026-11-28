@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="650" viewBox="0 0 1100 650" role="img" aria-labelledby="title desc">
+<title id="title">Customer Behavior Analysis — sample data</title><desc id="desc">Revenue by category and month for nine synthetic sample orders.</desc>
+<rect width="1100" height="650" rx="24" fill="#f7f9fc"/>
+<text x="56" y="62" font-family="Arial" font-size="30" font-weight="700" fill="#172033">Customer Behavior Analysis</text>
+<text x="56" y="96" font-family="Arial" font-size="16" fill="#64748b">Synthetic sample data • 9 orders • 5 customers • Total revenue ₹45,950</text>
+<text x="56" y="155" font-family="Arial" font-size="21" font-weight="700" fill="#24324a">Revenue by category</text>
+<g font-family="Arial" font-size="15" fill="#334155"><text x="56" y="240">Electronics</text><text x="56" y="310">Home</text><text x="56" y="380">Clothing</text><text x="56" y="450">Beauty</text></g>
+<g fill="#2563eb"><rect x="190" y="214" width="630" height="38" rx="8"/><rect x="190" y="284" width="159" height="38" rx="8"/><rect x="190" y="354" width="93" height="38" rx="8"/><rect x="190" y="424" width="50" height="38" rx="8"/></g>
+<g font-family="Arial" font-size="15" font-weight="700" fill="#172033"><text x="835" y="239">₹27,000</text><text x="364" y="309">₹6,800</text><text x="298" y="379">₹4,000</text><text x="255" y="449">₹2,150</text></g>
+<line x1="56" y1="500" x2="1044" y2="500" stroke="#dbe3ee" stroke-width="2"/>
+<text x="56" y="545" font-family="Arial" font-size="21" font-weight="700" fill="#24324a">Monthly revenue</text>
+<g fill="#0f9d78"><rect x="230" y="568" width="130" height="58" rx="8"/><rect x="485" y="584" width="130" height="42" rx="8"/><rect x="740" y="582" width="130" height="44" rx="8"/></g>
+<g font-family="Arial" font-size="15" fill="#334155" text-anchor="middle"><text x="295" y="558">₹16,300</text><text x="550" y="574">₹11,650</text><text x="805" y="572">₹12,000</text><text x="295" y="645">January</text><text x="550" y="645">February</text><text x="805" y="645">March</text></g></svg>
